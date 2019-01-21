@@ -1,1 +1,12 @@
-Welcome to the cros_internals wiki!
+Welcome to the cros-internal wiki!
+
+## ChromeOS/Chromium News
+* [Making Use Of Chrome's Ozone-GBM Intel Graphics Support On The Linux Desktop](https://www.phoronix.com/scan.php?page=news_item&px=Using-Ozone-GBM-On-Desktop) June 22, 2018 
+* [Chromium team may bring VP8 hardware acceleration for Hangouts on Kaby Lake Chromebooks](https://www.aboutchromebooks.com/news/chromium-team-may-bring-vp8-hardware-acceleration-for-hangouts-on-kaby-lake-chromebooks/)  May 9, 2018
+* [GPU acceleration coming to Linux apps on Chrome](https://www.reddit.com/r/chromeos/comments/8g6vxp/gpu_acceleration_coming_to_linux_apps_on_chrome/)
+
+## Other news
+* [Google Open-Sources "GraphicsFuzz" For Helping To Spot GPU Driver Bugs](https://www.phoronix.com/scan.php?page=news_item&px=Google-Opens-GraphicsFuzz)
+
+## Links
+* https://chromium.googlesource.com/chromium/src/+/HEAD/docs/linux_hw_video_decode.md
