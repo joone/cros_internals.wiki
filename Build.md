@@ -18,7 +18,7 @@ https://www.chromium.org/developers/how-tos/get-the-code/working-with-release-br
 
 # CrOS build
 
-## Build CrOS
+## Build CrOS and create a build image
 ```
 host $ cd $HOME/chromiumos
 host $ cros_sdk --enter --chrome_root=$HOME/chromium  
