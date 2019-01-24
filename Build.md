@@ -1,3 +1,4 @@
+# Get the source code
 ## Syncing and building a release tag
 
 Releases are tagged in git with the release version number.
