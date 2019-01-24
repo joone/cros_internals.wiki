@@ -1,4 +1,4 @@
-Welcome to the cros-internal wiki!
+Welcome to my Chromium wiki pages!
 
 ## ChromeOS/Chromium News
 * [Improved WebP decoding time and memory footprint](https://docs.google.com/document/d/1RDv8SusnNhNgqZ6veCZ-jWkfhMrdA5rI41AgFUqBE6A/edit#heading=h.7nki9mck5t64)
