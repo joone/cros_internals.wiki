@@ -53,7 +53,7 @@ chroot $ ./setup_board --board=${BOARD}
 chroot $ cros flash usb:// $(./get_latest_image.sh --board=${BOARD})/chromiumos_test_image.bin
 ```
 
-### Another way to build CrOS
+## Another way to build CrOS
 ```
 
 $ cd ~/git/chromium/src
@@ -69,7 +69,7 @@ crsdk$ gn args out_$SDK_BOARD/Release
 
 https://chromium.googlesource.com/chromiumos/docs/+/master/simple_chrome_workflow.md
 
-### Running a local build on Chromebook
+## Running a local build on Chromebook
 Under CrOS welcome screen.
 
 ```
@@ -88,16 +88,16 @@ cros$ cd out
 cros$ XDG_RUNTIME_DIR=/run/chrome ./chrome --ui-prioritize-in-gpu-process --use-gl=egl --user-data-dir=/home/chronos/ --bwsi --login-user='$guest' --login-profile=user --incognito --proxy-auto-detect --use-cras --enable-wayland-server --enable-hardware-overlays="single-fullscreen,single-on-top" --enable-drm-atomic http://mozilla.org
 
 ```
-### Build only chromium in chroot
+## Build only chromium in chroot
 ```
 chroot $ cd ~/chrome_root/src/
 chroot $ ninja -C c/Release chrome mash:all mus_demo ozone_demo
 ```
 
-### Test
+## Test
 ash_unittests display_unittests cc_unittests service_unittest browser_tests
 
-### References
+## References
 * http://www.chromium.org/chromium-os/how-tos-and-troubleshooting/building-chromium-browser
 * http://www.chromium.org/chromium-os/poking-around-your-chrome-os-device
 * http://www.chromium.org/chromium-os/developer-guide#TOC-Making-changes-to-packages-whose-source-code-is-checked-into-Chromium-OS-git-repositories
@@ -121,7 +121,7 @@ chroot$ emerge-amd64-generic chromeos-chrome
 chronos@localhost sudo su
 ```
 
-## Using chroot
+### Using chroot
 cros_sdk:make_chroot: All set up.  To enter the chroot, run:
 ```
 $ cros_sdk --enter 
@@ -132,7 +132,7 @@ delete the chroot cleanly, use:
 ```
 $ cros_sdk --delete 
 ```
-## Arch Linux
+### Arch Linux
 You can build CrOS in Arch Linux by enabling ozone-gbm as follows:
 * Add "target_os = ['android']" to .gclient in the parent directory of ./src
 * Install openJDK8 as follows:
