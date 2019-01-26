@@ -44,7 +44,7 @@ delete the chroot cleanly, use:
 ```
 $ cros_sdk --delete 
 ```
-Sometime, we need to delete the chroot when there is any conflict while updating the chroot.
+Sometimes, we need to delete the chroot when there is any conflict while updating the chroot.
 ## Update
 ```
 host $ cd $HOME/git/chromium/src
