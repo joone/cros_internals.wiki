@@ -33,7 +33,18 @@ chroot $ cros_workon start --board=$BOARD chromeos-chrome  # or cros_workon-amd6
 chroot $ ./build_packages --board=${BOARD} --accept_licenses="*"
 chroot $ ./build_image --board=${BOARD} --noenable_rootfs_verification test 
 ```
-
+### Using chroot
+cros_sdk:make_chroot: All set up.  To enter the chroot, run:
+```
+$ cros_sdk --enter 
+```
+CAUTION: Do *NOT* rm -rf the chroot directory; if there are stale bind
+mounts you may end up deleting your source tree too.  To unmount and
+delete the chroot cleanly, use:
+```
+$ cros_sdk --delete 
+```
+Sometime, we need to delete the chroot when there is any conflict while updating the chroot.
 ## Update
 ```
 host $ cd $HOME/git/chromium/src
@@ -100,7 +111,18 @@ ash_unittests display_unittests cc_unittests service_unittest browser_tests
 ## References
 * http://www.chromium.org/chromium-os/how-tos-and-troubleshooting/building-chromium-browser
 * http://www.chromium.org/chromium-os/poking-around-your-chrome-os-device
-* http://www.chromium.org/chromium-os/developer-guide#TOC-Making-changes-to-packages-whose-source-code-is-checked-into-Chromium-OS-git-repositories
+* http://www.chromium.org/chromium-os/developer-guide#TOC-Making-changes-to-packages-whose-source-code-is-checked-into-Chromium-OS-git-repositories### Using chroot
+cros_sdk:make_chroot: All set up.  To enter the chroot, run:
+```
+$ cros_sdk --enter 
+```
+CAUTION: Do *NOT* rm -rf the chroot directory; if there are stale bind
+mounts you may end up deleting your source tree too.  To unmount and
+delete the chroot cleanly, use:
+```
+$ cros_sdk --delete 
+```
+
  * https://github.com/ds-hwang/wiki/wiki/Build-Chromium-for-Chromium-OS-and-Deploy-to-real-device.
  
 ## Tips
@@ -121,17 +143,6 @@ chroot$ emerge-amd64-generic chromeos-chrome
 chronos@localhost sudo su
 ```
 
-### Using chroot
-cros_sdk:make_chroot: All set up.  To enter the chroot, run:
-```
-$ cros_sdk --enter 
-```
-CAUTION: Do *NOT* rm -rf the chroot directory; if there are stale bind
-mounts you may end up deleting your source tree too.  To unmount and
-delete the chroot cleanly, use:
-```
-$ cros_sdk --delete 
-```
 ### Arch Linux
 You can build CrOS in Arch Linux by enabling ozone-gbm as follows:
 * Add "target_os = ['android']" to .gclient in the parent directory of ./src
