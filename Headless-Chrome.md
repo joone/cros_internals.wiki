@@ -7,7 +7,7 @@
 ## Build
 ```
 $ ninja -C out/Release headless_shell
-
+```
 ## WebGL support
 * [Issue 617551: Support WebGL in headless](https://bugs.chromium.org/p/chromium/issues/detail?id=617551)
 * [Issue 765284: Support GPU hardware in headless mode](https://bugs.chromium.org/p/chromium/issues/detail?id=765284)
