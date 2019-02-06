@@ -9,5 +9,7 @@ Welcome to my Chromium wiki pages!
 ## Other news
 * [Google Open-Sources "GraphicsFuzz" For Helping To Spot GPU Driver Bugs](https://www.phoronix.com/scan.php?page=news_item&px=Google-Opens-GraphicsFuzz)
 
+## New Tech docs
+* [C++ Promises for Chromium](https://docs.google.com/document/d/1l12PAJgEtlrqTXKiw6mk2cR2jP7FAfCCDr-DGIdiC9w/edit?usp=sharing)
 ## Links
 * https://chromium.googlesource.com/chromium/src/+/HEAD/docs/linux_hw_video_decode.md
