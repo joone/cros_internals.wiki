@@ -6,7 +6,7 @@
 * [To CompositorFrameSink And Beyond](https://docs.google.com/presentation/d/1ou3qdnFhKdjR6gKZgDwx3YHDwVUF7y8eoqM3rhErMMQ/edit#slide=id.p)
 * [Blink Rendering](https://docs.google.com/presentation/d/1Iko1oIYb-VHwOOFU3rBPUcOO_9lAd3NutYluATgzV_0/view#slide=id.g36f1b50c08_0_3702)
 ## Video
-[HW Video Acceleration in Chrom{e,ium}{,OS}](https://docs.google.com/document/d/1LUXNNv1CXkuQRj_2Qg79WUsPDLKfOUboi1IWfX2dyQE/preview#)
+* [HW Video Acceleration in Chrom{e,ium}{,OS}](https://docs.google.com/document/d/1LUXNNv1CXkuQRj_2Qg79WUsPDLKfOUboi1IWfX2dyQE/preview#)
 
 ## Chromium Design Documents
 * https://www.chromium.org/developers/design-documents
