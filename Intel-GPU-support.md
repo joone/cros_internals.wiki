@@ -23,6 +23,9 @@
 ## Intel HD Graphics reference manual
 * [Programmer's Reference Manual, Volume5: Memory Views](https://01.org/sites/default/files/documentation/intel-gfx-prm-osrc-kbl-vol05-memory_views.pdf) (For the 2016-2017 Intel Core™ Processors, Celeron™ Processors, and Pentium™ Processors based on the "Kaby Lake" Platform)
 
+## VAAPI
+* https://github.com/intel/media-driver
+
 ## Readings..
 * [Notes on DRM Format Modifiers](https://varadgautam.wordpress.com/2017/01/10/notes-on-drm-format-modifiers/)
 * [Texture tiling and swizzling](https://fgiesen.wordpress.com/2011/01/17/texture-tiling-and-swizzling/)
