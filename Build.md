@@ -11,7 +11,7 @@ git fetch --tags
 ### Checkout whatever version you need (known versions can be seen with 'git show-ref --tags')
 ```
 git checkout -b your_release_branch 34.0.1847.9  # or more explicitly, tags/34.0.1847.9
-gclient sync --with_branch_heads --with_tags
+gclient sync --with_branch_heads --with_tags (--force => may need sometimes..)
 ```
 https://www.chromium.org/developers/how-tos/get-the-code/working-with-release-branches
 
