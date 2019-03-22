@@ -110,7 +110,9 @@ ash_unittests display_unittests cc_unittests service_unittest browser_tests
 ## References
 * http://www.chromium.org/chromium-os/how-tos-and-troubleshooting/building-chromium-browser
 * http://www.chromium.org/chromium-os/poking-around-your-chrome-os-device
-* http://www.chromium.org/chromium-os/developer-guide#TOC-Making-changes-to-packages-whose-source-code-is-checked-into-Chromium-OS-git-repositories### Using chroot
+* http://www.chromium.org/chromium-os/developer-guide#TOC-Making-changes-to-packages-whose-source-code-is-checked-into-Chromium-OS-git-repositories
+
+### Using chroot
 cros_sdk:make_chroot: All set up.  To enter the chroot, run:
 ```
 $ cros_sdk --enter 
