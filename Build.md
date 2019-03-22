@@ -87,8 +87,7 @@ Under CrOS welcome screen.
 host# ssh root@192.168.0.10 (chromebook IP address)
 cros$ cd /opt/google/chrome/
 cros$ mount -o remount,rw /    
-cros$ mkdir out                
-cros$ mkdir bin                
+cros$ mkdir out                               
 cros$ chown chronos:chronos out
 cros$ touch /var/run/disable_chrome_restart
 cros$ restart ui
