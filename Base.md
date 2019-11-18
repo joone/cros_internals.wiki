@@ -1,1 +1,2 @@
 * [Callback<> and Bind()](https://chromium.googlesource.com/chromium/src/+/lkgr/docs/callback.md)
+* [Threading and Tasks in Chrome](https://chromium.googlesource.com/chromium/src/+/master/docs/threading_and_tasks.md)
