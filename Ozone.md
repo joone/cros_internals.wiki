@@ -4,6 +4,7 @@ Ozone is a platform abstraction layer beneath the Aura window system that is use
 
 ## Tech docs
 * [OZONE Implementation using KMS/DRM](https://docs.google.com/document/d/1P99c6ygzVWPP2f2m2wtWS3XRnsBYy6Po3ydNfwtsgMU/edit)
+* https://dev.to/yaegashi/howto-building-chromium-on-ozone-gbm-for-rpi4-568e
 
 ## Bugs
 * [Implement PlatformScreen for all ozone platforms](https://bugs.chromium.org/p/chromium/issues/detail?id=872339)
