@@ -12,6 +12,10 @@ Welcome to my Chromium wiki pages!
 
 ## New Tech docs
 * [C++ Promises for Chromium](https://docs.google.com/document/d/1l12PAJgEtlrqTXKiw6mk2cR2jP7FAfCCDr-DGIdiC9w/edit?usp=sharing)
+
+## Videos
+* [Chrome University 2018: Life of a Pixel](https://www.youtube.com/watch?v=zVwDTLOOSmY)
+* [Life of a Pixel](https://www.youtube.com/watch?v=K2QHdgAKP-s)
 ## Links
 
 * https://joone.github.io/cros_internals/ (under construction)
