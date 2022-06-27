@@ -1,6 +1,7 @@
 Welcome to my Chromium wiki pages!
 
 ## ChromeOS/Chromium News
+* https://wiki.archlinux.org/title/Chrome_OS_devices/Crostini
 * [Improved WebP decoding time and memory footprint](https://docs.google.com/document/d/1RDv8SusnNhNgqZ6veCZ-jWkfhMrdA5rI41AgFUqBE6A/edit#heading=h.7nki9mck5t64)
 * [Making Use Of Chrome's Ozone-GBM Intel Graphics Support On The Linux Desktop](https://www.phoronix.com/scan.php?page=news_item&px=Using-Ozone-GBM-On-Desktop) June 22, 2018 
 * [Chromium team may bring VP8 hardware acceleration for Hangouts on Kaby Lake Chromebooks](https://www.aboutchromebooks.com/news/chromium-team-may-bring-vp8-hardware-acceleration-for-hangouts-on-kaby-lake-chromebooks/)  May 9, 2018
