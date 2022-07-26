@@ -11,9 +11,11 @@ Welcome to my Chromium wiki pages!
 ## Other news
 * [Google Open-Sources "GraphicsFuzz" For Helping To Spot GPU Driver Bugs](https://www.phoronix.com/scan.php?page=news_item&px=Google-Opens-GraphicsFuzz)
 
-## New Tech docs
+## Tech docs
 * https://toji.github.io/webgpu-gltf-case-study/
 * [Inside look at modern web browser (part 1)](https://developer.chrome.com/blog/inside-browser-part1/)
+* https://developer.chrome.com/blog/inside-browser-part2/
+* https://developer.chrome.com/blog/inside-browser-part3/
 * [C++ Promises for Chromium](https://docs.google.com/document/d/1l12PAJgEtlrqTXKiw6mk2cR2jP7FAfCCDr-DGIdiC9w/edit?usp=sharing)
 
 ## Videos
